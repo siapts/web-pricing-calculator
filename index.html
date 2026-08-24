@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Design Project Pricing Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="calculator">
+
+        <h1>Web Design Project Pricing Calculator</h1>
+
+        <p class="intro">
+            Estimate what you should charge for your next web design project.
+        </p>
+
+        <div class="form">
+
+            <label>
+                Design hours
+                <input type="number" id="designHours" value="20">
+            </label>
+
+            <label>
+                Development hours
+                <input type="number" id="developmentHours" value="30">
+            </label>
+
+            <label>
+                Hourly rate
+                <input type="number" id="hourlyRate" value="75">
+            </label>
+
+            <label>
+                Revision rounds
+                <input type="number" id="revisionRounds" value="2">
+            </label>
+
+            <label>
+                Hours per revision round
+                <input type="number" id="revisionHours" value="3">
+            </label>
+
+            <label>
+                Project expenses
+                <input type="number" id="expenses" value="100">
+            </label>
+            
+            <label>
+                Overhead percentage
+                <input type="number" id="overhead" value="15">
+            </label>
+
+            <button onclick="calculatePrice()">
+                Calculate Price
+            </button>
+
+        </div>
+
+        <section id="results" class="results hidden">
+
+            <h2>Your Recommended Price</h2>
+
+            <div class="price" id="recommendedPrice">
+                $0
+            </div>
+
+            <div class="price-options">
+                <div>
+                    <span>Minimum</span>
+                    <strong id="minimumPrice">$0</strong>
+                </div>
+
+                <div>
+                    <span>Recommended</span>
+                    <strong id="recommendedPrice2">$0</strong>
+                </div>
+
+                <div>
+                    <span>Premium</span>
+                    <strong id="premiumPrice">$0</strong>
+                </div>
+            </div>
+
+            <p>
+                Estimated project hours:
+                <strong id="totalHours">0</strong>
+            </p>
+
+            <hr>
+
+            <h3>Want a complete pricing system?</h3>
+
+            <p>
+                Get the Web Designer Pricing Toolkit for $9.
+            </p>
+
+            <button class="buy-button">
+                Get the Toolkit
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
